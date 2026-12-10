@@ -1,4 +1,4 @@
-# Global Tech Layoffs Analysis Dashboard
+# Global Workforce Layoff Analysis
 
 [![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811.svg)](https://app.powerbi.com/view?r=eyJrIjoiMDY4OGE4MDMtZDdiZC00NWFkLTk0YzgtMDUxZWRkNTQ2NmRlIiwidCI6IjA0MzhhZTg4LWY4OTgtNDEyZS1hNDQ2LWM3Y2ZjY2E5Zjk0MSJ9)
 [![Dataset](https://img.shields.io/badge/Dataset-2020--2025-blue.svg)](#dataset)
