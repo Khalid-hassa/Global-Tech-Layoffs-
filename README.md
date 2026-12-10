@@ -1,73 +1,191 @@
-# Global Tech Layoffs
+# Global Tech Layoffs Analysis Dashboard
 
-This global tech layoffs Power BI dashboard is built on real-world dataset. The dashboard helps us to analyze the trend of tech layoffs in different industies between 2020 - 2025. The dashboard contains of three page Overview, Detailed Overview and Company & Country with different charts and visual, which makes anyone to easily understand the raw data to meaningful insights.
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811.svg)](https://powerbi.microsoft.com/)
+[![Dataset](https://img.shields.io/badge/Dataset-2020--2025-blue.svg)](#dataset)
+
+A business intelligence dashboard that analyzes global technology-industry layoffs from 2020 to 2025. Built in Microsoft Power BI, the project transforms workforce reduction data into an interactive reporting experience for studying layoffs by year, industry, country, company, and market share.
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Dashboard Preview](#dashboard-preview)
+- [Key Findings](#key-findings)
+- [Analysis Dimensions](#analysis-dimension)
+- [Dashboard Pages](#dashboard-pages)
+- [Technology and Skills](#technology-and-skills)
+- [Dataset](#dataset)
+- [Getting Started](#getting-started)
+- [How to Use](#how-to-use)
+- [Conclusion](#conclusion)
+- [Future Improvements](#future-improvements)
+- [Author](#author)
 
 ## Project Overview
 
--Analyze the year-wise trend of layoffs
+Technology-sector layoffs affect companies, employees, markets, and regional economies. This project provides a consolidated analytical view of layoffs worldwide, helping users identify:
 
--Layoffs in diffrent industries
+- Annual layoff trends
+- Industries with the largest workforce reductions
+- Companies and countries most affected
+- Monthly patterns across the reporting period
+- Relative industry market share
+- Detailed company-level and country-level data
 
--Number of layoffs associated with company
+The dashboard is designed for executive overview, exploratory analysis, and drill-through reporting.
 
--Total number to countries affected with number of employees
+## Dashboard Preview
 
--Market share of each industy
+### Overview
 
-## Findings (KPIs)
+<img width="1362" height="692" alt="Power BI overview dashboard" src="https://github.com/user-attachments/assets/821fc2d6-d4e4-4807-b520-798474e46237" />
 
-**761,204** layoffs between 2020 and 2025
+The overview page provides high-level KPIs and an interactive summary of layoffs by year and industry.
 
-**2805** companies impacted
+### Country and Company Analysis
 
-**67** countries laid off total 761,204 employees
+<img width="1366" height="692" alt="Country and company analysis dashboard" src="https://github.com/user-attachments/assets/7aacbb39-54f0-4e42-8fb5-ffff7bfb4202" />
 
-# Dashboard
+The country and company page compares the largest affected organizations and locations.
 
-## Overview
+## Key Findings
 
+| KPI | Value |
+|---|---:|
+| Reporting period | 2020–2025 |
+| Employees laid off | 761,204 |
+| Companies impacted | 2,805 |
+| Countries affected | 67 |
 
-<img width="1362" height="692" alt="Overview" src="https://github.com/user-attachments/assets/821fc2d6-d4e4-4807-b520-798474e46237" />
+Additional findings include:
 
-Overview Page it consists of:
+- The Hardware industry recorded the largest industry share at **11.37%**, with **86,528 employees** laid off.
+- The January-to-April period experienced the highest concentration of layoffs.
+- **Intel** recorded more than **43,000** layoffs, the highest company-level total in the dataset.
+- The **United States** was the most affected country, with more than **543,000** layoffs.
+- **China** reported the lowest displayed country total at approximately **8,000** employees.
+- **2023** was the peak year, with more than **264,000 layoffs**, representing approximately **31%** of the total.
+- **2021** recorded the lowest annual total, at approximately **16,000 layoffs**.
 
-. KPI cards to show the numbers 
+> Findings should be interpreted within the limits of the source dataset and reporting period.
 
-. Visualize number of layoffs along with percentage using line chart
+## Analysis Dimensions
 
-. Inside the table visual utilized the conditional formating to show the data bars with industry share
+The dashboard analyzes layoffs across:
 
-. Added Page Navigation to easily navigate to different pages
+- Year
+- Month
+- Industry
+- Company
+- Country
+- Employee count
+- Industry market share
+- Percentage change over time
 
-. Use Slicers to summarize into different industry and year with additional clear filter button
+## Dashboard Pages
 
+### 1. Overview
 
-## Country & Company wise Analysis
+The overview page includes:
 
+- Layoff KPI cards
+- Year-wise layoff trend
+- Layoff count and percentage visualizations
+- Industry-level data bars
+- Industry and year slicers
+- A clear-filter action
+- Page navigation controls
 
+### 2. Country and Company Analysis
 
-<img width="1366" height="692" alt="Country & company" src="https://github.com/user-attachments/assets/7aacbb39-54f0-4e42-8fb5-ffff7bfb42bd" />
+The country and company page includes:
 
-Country & Company consists of:
+- Top 10 companies by layoffs
+- Top 10 countries by layoffs
+- Stacked bar charts for comparison
+- Year-wise layoff totals and trends
+- Percentage-based trend analysis
 
-. Stacked bar charts which demontraet top 10 company & country with number of layoffs
+### 3. Detailed View
 
-. Third visual shows year-wise number and line shows the trend with percentage
+The detailed view uses table and drill-through functionality to display supporting company- and country-level records.
 
+## Technology and Skills
 
-## Detailed View
+- Microsoft Power BI
+- Interactive dashboard design
+- Data modeling
+- DAX or calculated measures
+- Slicers and cross-filtering
+- Conditional formatting
+- KPI cards
+- Stacked and line charts
+- Drill-through navigation
+- Business storytelling
 
-. Utilized a table chart for drill through features for detailed view about country and company-wise data.
+## Dataset
 
+The source dataset contains real-world or public layoff records spanning **2020 through 2025**. It includes workforce reduction information for technology companies across countries and industries.
 
-## Conclusion 
+Core analytical fields include:
 
-The Hardware industry recorded the highest share, contributing 11.37% of the market, with 86,528 employees laid off between 2020 and 2025.
+| Field | Purpose |
+|---|---|
+| Company | Organization that announced layoffs |
+| Industry | Business sector associated with the company |
+| Country | Location affected by the reduction |
+| Year | Reporting year |
+| Month | Reporting month |
+| Employees Laid Off | Number of employees impacted |
 
-Overall, the period between January and April experienced the highest number of layoffs.
+The source dataset is used solely for analytical reporting and portfolio demonstration.
 
-Intel emerged as the global leader in tech layoffs, cutting more than 43,000 employees.
+## Getting Started
 
-The United States was the most affected country, with over 543,000 job losses, while China reported the lowest layoffs at around 8,000 employees.
+### Prerequisites
 
-In 2023, layoffs peaked at over 264,000 employees (31% of total cuts), whereas 2021 recorded the lowest layoffs with only 16,000.
+- Microsoft Power BI Desktop
+- Access to the Power BI data source or dataset used when the report was created
+
+### Open the Project
+
+1. Download or clone this repository.
+2. Open the Power BI report file in Microsoft Power BI Desktop.
+3. Refresh the data source if credentials or file paths are required.
+4. Use the overview, country/company, and detailed pages to explore the dataset.
+
+```bash
+git clone https://github.com/Khalid-hassa/Global-Tech-Layoffs-.git
+cd Global-Tech-Layoffs-
+```
+
+## How to Use
+
+1. Start on the **Overview** page.
+2. Use the industry and year slicers to filter the report.
+3. Compare total layoffs and industry share across the KPI and chart views.
+4. Navigate to **Country & Company** for location and organization analysis.
+5. Drill through from relevant visuals to inspect detailed records.
+6. Use the clear-filter control to reset the dashboard view.
+
+## Conclusion
+
+The dashboard reveals that global technology layoffs peaked in 2023 and were concentrated across a limited set of industries, companies, and countries. Hardware companies represented the largest industry share in the reporting period, while the United States accounted for most recorded layoffs.
+
+This project demonstrates practical skills in data visualization, dashboard navigation, comparative analysis, KPI reporting, and converting complex workforce data into accessible business insights.
+
+## Future Improvements
+
+- Add an explicit source and data update date
+- Include the Power BI report file or provide a published report link
+- Add a data dictionary and refresh instructions
+- Include sector-level population or workforce context for stronger normalization
+- Add year-over-year percentage-change measures
+- Add forecast and trend analysis
+- Add automated data quality and refresh monitoring
+- Publish an accessible mobile Power BI layout
+
+## Author
+
+**Khalid Hassan**
+
+- GitHub: [@Khalid-hassa](https://github.com/Khalid-hassa)
