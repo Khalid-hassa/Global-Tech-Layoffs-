@@ -1,16 +1,18 @@
 # Global Tech Layoffs Analysis Dashboard
 
-[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811.svg)](https://powerbi.microsoft.com/)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811.svg)](https://app.powerbi.com/view?r=eyJrIjoiMDY4OGE4MDMtZDdiZC00NWFkLTk0YzgtMDUxZWRkNTQ2NmRlIiwidCI6IjA0MzhhZTg4LWY4OTgtNDEyZS1hNDQ2LWM3Y2ZjY2E5Zjk0MSJ9)
 [![Dataset](https://img.shields.io/badge/Dataset-2020--2025-blue.svg)](#dataset)
 
 A business intelligence dashboard that analyzes global technology-industry layoffs from 2020 to 2025. Built in Microsoft Power BI, the project transforms workforce reduction data into an interactive reporting experience for studying layoffs by year, industry, country, company, and market share.
+
+**[View the live dashboard](https://app.powerbi.com/view?r=eyJrIjoiMDY4OGE4MDMtZDdiZC00NWFkLTk0YzgtMDUxZWRkNTQ2NmRlIiwidCI6IjA0MzhhZTg4LWY4OTgtNDEyZS1hNDQ2LWM3Y2ZjY2E5Zjk0MSJ9)**
 
 ## Table of Contents
 
 - [Project Overview](#project-overview)
 - [Dashboard Preview](#dashboard-preview)
 - [Key Findings](#key-findings)
-- [Analysis Dimensions](#analysis-dimension)
+- [Analysis Dimensions](#analysis-dimensions)
 - [Dashboard Pages](#dashboard-pages)
 - [Technology and Skills](#technology-and-skills)
 - [Dataset](#dataset)
@@ -176,7 +178,7 @@ This project demonstrates practical skills in data visualization, dashboard navi
 ## Future Improvements
 
 - Add an explicit source and data update date
-- Include the Power BI report file or provide a published report link
+- Include additional published report links
 - Add a data dictionary and refresh instructions
 - Include sector-level population or workforce context for stronger normalization
 - Add year-over-year percentage-change measures
